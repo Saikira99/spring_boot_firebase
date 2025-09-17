@@ -23,8 +23,16 @@
       };
       # Runs when a workspace is (re)started
       onStart = {
-        run-server = "PORT=3000 mvn spring-boot:run";
+        run-server = "mvn spring-boot:run";
       };
     };
+    previews = [
+      {
+        id = "swagger-ui";
+        name = "Swagger UI";
+        port = 8080;
+        path = "/swagger-ui.html";
+      }
+    ];
   };
 }
